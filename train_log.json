@@ -1,0 +1,47 @@
+[
+ {
+  "epoch": 1,
+  "val_acc": 0.8674,
+  "seconds": 13.2
+ },
+ {
+  "epoch": 2,
+  "val_acc": 0.8902,
+  "seconds": 14.3
+ },
+ {
+  "epoch": 3,
+  "val_acc": 0.9066,
+  "seconds": 12.9
+ },
+ {
+  "epoch": 4,
+  "val_acc": 0.9096,
+  "seconds": 12.8
+ },
+ {
+  "epoch": 5,
+  "val_acc": 0.9118,
+  "seconds": 12.8
+ },
+ {
+  "epoch": 6,
+  "val_acc": 0.9136,
+  "seconds": 13.2
+ },
+ {
+  "epoch": 7,
+  "val_acc": 0.9188,
+  "seconds": 13.2
+ },
+ {
+  "epoch": 8,
+  "val_acc": 0.9136,
+  "seconds": 13.9
+ },
+ {
+  "epoch": 9,
+  "val_acc": 0.9176,
+  "seconds": 12.6
+ }
+]

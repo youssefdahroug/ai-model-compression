@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "variant": "float32",
+   "val_acc": 0.9188,
+   "size_kb": 814.9,
+   "latency_ms": 0.15,
+   "test_acc": 0.9148
+  },
+  {
+   "variant": "linear baseline",
+   "val_acc": 0.8544,
+   "size_kb": 33.4,
+   "latency_ms": 0.01,
+   "test_acc": 0.844
+  },
+  {
+   "variant": "dynamic int8",
+   "val_acc": 0.9186,
+   "size_kb": 224.0,
+   "latency_ms": 0.19,
+   "test_acc": 0.9152
+  },
+  {
+   "variant": "static int8",
+   "val_acc": 0.9178,
+   "size_kb": 215.7,
+   "latency_ms": 0.19,
+   "test_acc": 0.9132
+  },
+  {
+   "variant": "pruned 50%",
+   "val_acc": 0.918,
+   "size_kb": 815.0,
+   "latency_ms": 0.15,
+   "test_acc": 0.9142
+  },
+  {
+   "variant": "pruned 80%",
+   "val_acc": 0.898,
+   "size_kb": 815.0,
+   "latency_ms": 0.16,
+   "test_acc": 0.8959
+  },
+  {
+   "variant": "pruned 80% + dynamic int8",
+   "val_acc": 0.8986,
+   "size_kb": 224.0,
+   "latency_ms": 0.17,
+   "test_acc": 0.8949
+  }
+ ],
+ "pruned80_sparsity": 0.8,
+ "train_log": [
+  {
+   "epoch": 1,
+   "val_acc": 0.8674,
+   "seconds": 13.2
+  },
+  {
+   "epoch": 2,
+   "val_acc": 0.8902,
+   "seconds": 14.3
+  },
+  {
+   "epoch": 3,
+   "val_acc": 0.9066,
+   "seconds": 12.9
+  },
+  {
+   "epoch": 4,
+   "val_acc": 0.9096,
+   "seconds": 12.8
+  },
+  {
+   "epoch": 5,
+   "val_acc": 0.9118,
+   "seconds": 12.8
+  },
+  {
+   "epoch": 6,
+   "val_acc": 0.9136,
+   "seconds": 13.2
+  },
+  {
+   "epoch": 7,
+   "val_acc": 0.9188,
+   "seconds": 13.2
+  },
+  {
+   "epoch": 8,
+   "val_acc": 0.9136,
+   "seconds": 13.9
+  },
+  {
+   "epoch": 9,
+   "val_acc": 0.9176,
+   "seconds": 12.6
+  }
+ ]
+}
